@@ -8,3 +8,8 @@ Los beneficios de hacer ejercicios de fuerza son:
 - Aumenta tu capacidad muscular
 - Ayuda a quemar calorias incluso despues del ejercicio
 - Mejor forma del cuerpo
+
+## Instrucciones
+1. Haz calentamiento por 5 a 10 minutos
+2. Elige un ejercicio (lagartijas, sentadillas, peso muerto, mancuernas, etc.)
+3. Termina con un enfriamiento y estiraciones
