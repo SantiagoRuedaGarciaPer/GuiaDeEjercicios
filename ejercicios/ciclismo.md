@@ -12,3 +12,8 @@ El ciclismo es un ejercicio que requiere una bicicleta para moverse con ella mie
 2. Elije la ruta
 3. Completa la ruta
 4. Estira un poco los musculos cada tanto para no entumecerte
+
+## Consejos
+1. Mantente hidratado
+2. Estira en cada parada
+3. Elije un ritmo que puedas mantener
