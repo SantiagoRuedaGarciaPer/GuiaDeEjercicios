@@ -13,3 +13,8 @@ Los beneficios de hacer ejercicios de flexibilidad son:
 1. Comienza con un calentamiento de 5 a 10 minutos
 2. Realiza la actividad por un *minimo* de **30 minutos**
 3. Termina con un suave estiramiento para relajar los musculos
+
+## Consejos
+- Mantente hidratado
+- No te exedas, si no puedes hacer un ejercicio, hazlo hasta donde puedas
+- Se constante, si no lo haces perderas mucha flexibilidad
