@@ -6,3 +6,9 @@ El ciclismo es un ejercicio que requiere una bicicleta para moverse con ella mie
 ## Beneficios
 - Mejora la resistencia
 - Aumenta la capacidad cardiovascular
+
+## Instrucciones
+1. Calienta un poco antes de empezar
+2. Elije la ruta
+3. Completa la ruta
+4. Estira un poco los musculos cada tanto para no entumecerte
