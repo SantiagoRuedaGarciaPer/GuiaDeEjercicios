@@ -13,3 +13,8 @@ Los beneficios de hacer ejercicios de fuerza son:
 1. Haz calentamiento por 5 a 10 minutos
 2. Elige un ejercicio (lagartijas, sentadillas, peso muerto, mancuernas, etc.)
 3. Termina con un enfriamiento y estiraciones
+
+## Consejos
+- Levanta el peso que seas capaz, no te exedas
+- Si sientes que no puedes seguir, descansa unos minutos
+- Mantente hidratado
