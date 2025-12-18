@@ -12,3 +12,7 @@ El boxeo es un deporte de lucha
 1. Calienta
 2. Realiza una lucha o practica
 3. Estira
+
+## Consejos
+- Mantente hidratado
+- Lleva equipo para protejer tus partes mas sencibles
