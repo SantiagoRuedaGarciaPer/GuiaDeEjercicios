@@ -7,3 +7,8 @@ El boxeo es un deporte de lucha
 - Mejora la resistencia
 - Mejora el umbral del dolor
 - tonifica el cuerpo
+
+## Instrucciones
+1. Calienta
+2. Realiza una lucha o practica
+3. Estira
