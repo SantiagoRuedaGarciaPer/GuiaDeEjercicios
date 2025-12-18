@@ -8,3 +8,8 @@ Los beneficios de hacer ejercicios de flexibilidad son:
 - Aumenta la capacidad del musculo para contraerse y extenderse
 - Ayuda a quemar calorias
 - Mantiene la forma fisica
+
+## Instrucciones
+1. Comienza con un calentamiento de 5 a 10 minutos
+2. Realiza la actividad por un *minimo* de **30 minutos**
+3. Termina con un suave estiramiento para relajar los musculos
