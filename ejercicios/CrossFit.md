@@ -12,3 +12,7 @@ El CrossFit es un deporte que requiere uso de muchos musculos
 - Calienta
 - Elije la rutina
 - Estira
+
+## consejos
+- mantente hidratado
+- no te exedas
